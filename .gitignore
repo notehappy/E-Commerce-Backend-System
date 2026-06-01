@@ -8,3 +8,4 @@ dist
 .DS_Store
 coverage
 >>>>>>> c84729764e7772230d579ede1846f848d7607ec7
+node_modules/
